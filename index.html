@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New York City Travel Gallery - Explore NYC</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;900&family=Playfair+Display:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🗽</span>
+                <span class="logo-text">NYC Explorer</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li class="nav-item"><a href="#games" class="nav-link">Fun Games</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About NYC</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="hero-welcome">Welcome to</span>
+                <span class="hero-main">NEW YORK CITY</span>
+                <span class="hero-tagline">The City That Never Sleeps</span>
+            </h1>
+            <p class="hero-description">Discover the magic of the Big Apple - From Times Square to Central Park</p>
+            <a href="#gallery" class="hero-btn">Explore Gallery</a>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll Down</span>
+            <div class="scroll-arrow">↓</div>
+        </div>
+    </section>
+
+    <!-- Photo Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">NYC Photo Gallery</h2>
+                <p class="section-subtitle">Explore the iconic landmarks and hidden gems of New York City</p>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Places</button>
+                <button class="filter-btn" data-filter="landmarks">Landmarks</button>
+                <button class="filter-btn" data-filter="parks">Parks</button>
+                <button class="filter-btn" data-filter="skyline">Skyline</button>
+                <button class="filter-btn" data-filter="culture">Culture</button>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="gallery-grid">
+                
+                <!-- Landmarks -->
+                <article class="gallery-item" data-category="landmarks">
+                    <div class="image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1485738422979-f5c462d49f74?w=600&h=400&fit=crop" alt="Statue of Liberty" loading="lazy">
+                        <div class="image-overlay">
+                            <h3 class="image-title">Statue of Liberty</h3>
+                            <p class="image-location">📍 Liberty Island</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="gallery-item" data-category="landmarks">
+                    <div class="image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1500916434205-0c77489c6cf7?w=600&h=400&fit=crop" alt="Brooklyn Bridge" loading="lazy">
+                        <div class="image-overlay">
+                            <h3 class="image-title">Brooklyn Bridge</h3>
+                            <p class="image-location">📍 East River</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="gallery-item" data-category="landmarks">
+                    <div class="image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=600&h=400&fit=crop" alt="Times Square" loading="lazy">
+                        <div class="image-overlay">
+                            <h3 class="image-title">Times Square</h3>
+                            <p class="image-location">📍 Manhattan</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Parks -->
+                <article class="gallery-item" data-category="parks">
+                    <div class="image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1518391846015-55a9cc003b25?w=600&h=400&fit=crop" alt="Central Park" loading="lazy">
+                        <div class="image-overlay">
+                            <h3 class="image-title">Central Park</h3>
+                            <p class="image-location">📍 Manhattan</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="gallery-item" data-category="parks">
+                    <div class="image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1568515387631-8b650bbcdb90?w=600&h=400&fit=crop" alt="High Line Park" loading="lazy">
+                        <div class="image-overlay">
+                            <h3 class="image-title">High Line Park</h3>
+                            <p class="image-location">📍 Chelsea</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="gallery-item" data-category="parks">
+                    <div class="image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1534351590666-13e3e96b5017?w=600&h=400&fit=crop" alt="Bryant Park" loading="lazy">
+                        <div class="image-overlay">
+                            <h3 class="image-title">Bryant Park</h3>
+                            <p class="image-location">📍 Midtown Manhattan</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Skyline -->
+                <article class="gallery-item" data-category="skyline">
+                    <div class="image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=600&h=400&fit=crop" alt="Manhattan Skyline" loading="lazy">
+                        <div class="image-overlay">
+                            <h3 class="image-title">Manhattan Skyline</h3>
+                            <p class="image-location">📍 NYC</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="gallery-item" data-category="skyline">
+                    <div class="image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1538970272646-f61fabb3a8a2?w=600&h=400&fit=crop" alt="Empire State Building" loading="lazy">
+                        <div class="image-overlay">
+                            <h3 class="image-title">Empire State Building</h3>
+                            <p class="image-location">📍 Midtown</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="gallery-item" data-category="skyline">
+                    <div class="image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1490644658840-3f2e3f8c5625?w=600&h=400&fit=crop" alt="NYC at Night" loading="lazy">
+                        <div class="image-overlay">
+                            <h3 class="image-title">NYC at Night</h3>
+                            <p class="image-location">📍 City Views</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Culture -->
+                <article class="gallery-item" data-category="culture">
+                    <div class="image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=600&h=400&fit=crop" alt="Broadway Theater" loading="lazy">
+                        <div class="image-overlay">
+                            <h3 class="image-title">Broadway Theater</h3>
+                            <p class="image-location">📍 Theater District</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="gallery-item" data-category="culture">
+                    <div class="image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1555109307-f7d9da25c244?w=600&h=400&fit=crop" alt="Museum of Modern Art" loading="lazy">
+                        <div class="image-overlay">
+                            <h3 class="image-title">Museum of Modern Art</h3>
+                            <p class="image-location">📍 Midtown</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="gallery-item" data-category="culture">
+                    <div class="image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1560786917-ec5e3bb4f6fc?w=600&h=400&fit=crop" alt="Street Art NYC" loading="lazy">
+                        <div class="image-overlay">
+                            <h3 class="image-title">Street Art</h3>
+                            <p class="image-location">📍 Brooklyn</p>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Fun & Games Section -->
+    <section id="games" class="games-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Fun & Interactive Games</h2>
+                <p class="section-subtitle">Click, Play, and Explore NYC in Fun Ways!</p>
+            </div>
+
+            <div class="games-grid">
+                
+                <!-- Game 1: Statue of Liberty Glow -->
+                <div class="game-card">
+                    <h3 class="game-title">✨ Light Up Liberty</h3>
+                    <p class="game-description">Click the button to make the Statue of Liberty glow!</p>
+                    <div class="game-content">
+                        <img src="https://images.unsplash.com/photo-1485738422979-f5c462d49f74?w=400&h=300&fit=crop" 
+                             alt="Statue of Liberty" 
+                             class="game-image liberty-statue"
+                             id="libertyStatue">
+                        <button class="game-btn" id="libertyBtn">🔆 Click to Glow</button>
+                        <p class="game-status" id="libertyStatus">Click the button above!</p>
+                    </div>
+                </div>
+
+                <!-- Game 2: NYC Trivia -->
+                <div class="game-card">
+                    <h3 class="game-title">🎯 NYC Trivia Challenge</h3>
+                    <p class="game-description">Test your NYC knowledge!</p>
+                    <div class="game-content">
+                        <div id="triviaQuestion" class="trivia-question">
+                            What is the nickname of New York City?
+                        </div>
+                        <div class="trivia-options">
+                            <button class="trivia-btn" data-answer="correct">The Big Apple</button>
+                            <button class="trivia-btn" data-answer="wrong">The Golden City</button>
+                            <button class="trivia-btn" data-answer="wrong">The Windy City</button>
+                            <button class="trivia-btn" data-answer="wrong">Sin City</button>
+                        </div>
+                        <p class="trivia-result" id="triviaResult"></p>
+                    </div>
+                </div>
+
+                <!-- Game 3: NYC Fun Facts -->
+                <div class="game-card">
+                    <h3 class="game-title">📚 NYC Fun Facts</h3>
+                    <p class="game-description">Discover amazing facts about NYC!</p>
+                    <div class="game-content">
+                        <div class="fact-display" id="factDisplay">
+                            Click below to discover a fun fact!
+                        </div>
+                        <button class="game-btn" id="factBtn">🎲 Show Fun Fact</button>
+                    </div>
+                </div>
+
+                <!-- Game 4: Find the Landmark -->
+                <div class="game-card">
+                    <h3 class="game-title">🔍 Guess the Landmark</h3>
+                    <p class="game-description">Can you identify this NYC landmark?</p>
+                    <div class="game-content">
+                        <img src="https://images.unsplash.com/photo-1500916434205-0c77489c6cf7?w=400&h=300&fit=crop" 
+                             alt="Mystery Landmark" 
+                             class="game-image mystery-landmark"
+                             id="mysteryLandmark">
+                        <input type="text" id="landmarkGuess" class="landmark-input" placeholder="Type your guess...">
+                        <button class="game-btn" id="guessBtn">Submit Guess</button>
+                        <p class="game-status" id="guessResult"></p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- About NYC Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Why New York City is the Best</h2>
+                <p class="section-subtitle">Discover what makes NYC truly special</p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="about-icon">🏙️</div>
+                    <h3>Iconic Skyline</h3>
+                    <p>Home to world-famous skyscrapers like the Empire State Building and One World Trade Center</p>
+                </div>
+
+                <div class="about-card">
+                    <div class="about-icon">🎭</div>
+                    <h3>Cultural Capital</h3>
+                    <p>Broadway shows, world-class museums, and diverse art scenes from every corner of the globe</p>
+                </div>
+
+                <div class="about-card">
+                    <div class="about-icon">🍕</div>
+                    <h3>Food Paradise</h3>
+                    <p>From authentic pizza to Michelin-starred restaurants, NYC has it all</p>
+                </div>
+
+                <div class="about-card">
+                    <div class="about-icon">🌳</div>
+                    <h3>Urban Parks</h3>
+                    <p>Central Park, High Line, and hundreds of green spaces in the concrete jungle</p>
+                </div>
+
+                <div class="about-card">
+                    <div class="about-icon">🚇</div>
+                    <h3>24/7 Energy</h3>
+                    <p>The city truly never sleeps - always something happening at any hour</p>
+                </div>
+
+                <div class="about-card">
+                    <div class="about-icon">🌍</div>
+                    <h3>Melting Pot</h3>
+                    <p>Over 800 languages spoken, celebrating diversity from every nation</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Plan Your NYC Visit</h2>
+                <p class="section-subtitle">Get in touch for travel tips and recommendations</p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Visit Information</h3>
+                    <div class="info-item">
+                        <span class="info-icon">📍</span>
+                        <span>New York City, USA</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon">✈️</span>
+                        <span>JFK, LaGuardia, Newark Airports</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon">🌡️</span>
+                        <span>Best Time: April-June, September-November</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon">💰</span>
+                        <span>Currency: US Dollar ($)</span>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <textarea placeholder="Your Message" rows="4" required></textarea>
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">🗽 NYC </h3>
+                    <p>Your ultimate guide to exploring the Big Apple</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#games">Games</a></li>
+                        <li><a href="#about">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow NYC</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-icon">📘 Facebook</a>
+                        <a href="#" class="social-icon">📷 Instagram</a>
+                        <a href="#" class="social-icon">🐦 Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 krish naidu. Made with ❤️ for New York City</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" aria-label="Close lightbox">&times;</button>
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightbox-img">
+            <div class="lightbox-info">
+                <h2 class="lightbox-title" id="lightbox-title"></h2>
+                <p class="lightbox-location" id="lightbox-location"></p>
+            </div>
+        </div>
+        <button class="lightbox-nav lightbox-prev" aria-label="Previous image">‹</button>
+        <button class="lightbox-nav lightbox-next" aria-label="Next image">›</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
